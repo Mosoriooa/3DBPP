@@ -5,7 +5,8 @@ import plotly.graph_objects as go
 # CARGA
 # =============================
 
-df = pd.read_csv("estiba_resultado.csv")
+nombrecsv= "estiba_resultado_2026-05-10_23-29-01.csv"
+df = pd.read_csv(nombrecsv)
 
 if df.empty:
     print("Archivo vacío")
@@ -195,4 +196,4 @@ fig.update_layout(
 fig.show()
 fig.write_html("estiba_realista.html")
 
-print("✅ Archivo generado: estiba_realista.html")
+print("✅ Archivo generado: ", nombrecsv)

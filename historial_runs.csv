@@ -1,0 +1,3 @@
+fecha,hora,archivo_resultado,population_size,generations,mutation_rate,elitism,step,items_total,items_colocados,items_no_colocados,utilizacion_vol_pct,espacio_vacio_cm3,mejor_fitness,tiempo_segundos,truck_id,truck_ancho,truck_alto,truck_profundidad,items_colocados_pct
+2026-05-11,02:17:24,estiba_resultado_2026-05-11_02-17-24_PS5_G5_MR0.15_E2_ST15.csv,5,5,0.15,2,15,200,116,84,51.3187,30425792,0.391311,259.05,T1,250,250,1000,
+2026-05-11,02:29:05,estiba_resultado_2026-05-11_02-29-05_PS5_G5_MR0.15_E2_ST15.csv,5,5,0.15,2,15,200,115,85,49.97,31266579,0.381749,272.31,T1,250,250,1000,57.5

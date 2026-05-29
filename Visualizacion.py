@@ -5,7 +5,7 @@ import plotly.graph_objects as go
 # CARGA
 # =============================
 
-nombrecsv= "estiba_resultado_2026-05-10_23-29-01.csv"
+nombrecsv= "estiba_tabu_2026-05-28_11-52-38_TT5_IT30_NI10_NS15_ST10.csv"
 df = pd.read_csv(nombrecsv)
 
 if df.empty:

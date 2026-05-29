@@ -1,0 +1,4 @@
+fecha,hora,metaheuristica,archivo_resultado,tabu_tenure,max_iterations,max_no_improve,neighborhood_size,step,iters_ejecutadas,cache_hits,items_total,items_colocados,items_no_colocados,items_colocados_pct,utilizacion_vol_pct,espacio_vacio_cm3,mejor_fitness,tiempo_segundos,truck_id,truck_ancho,truck_alto,truck_profundidad,cache_evaluaciones,violaciones_zona,colisiones
+2026-05-28,08:45:10,Tabu Search,estiba_tabu_2026-05-28_08-45-10_TT15_IT300_NI60_NS25_ST20.csv,15,300,60,25,20,300,7491.0,200,133,67,66.5,67.89,20069640,0.48758,28093.46,T1,250,250,1000,,,
+2026-05-28,11:52:38,Tabu Search,estiba_tabu_2026-05-28_11-52-38_TT5_IT30_NI10_NS15_ST10.csv,5,30,10,15,10,30,,200,124,76,62.0,70.33,18543226,0.468598,7909.18,T1,250,250,1000,451.0,0.0,0.0
+2026-05-29,08:14:30,Tabu Search,estiba_tabu_2026-05-29_08-14-30_TT15_IT30_NI30_NS10_ST5.csv,15,30,30,10,5,30,,200,128,72,64.0,72.7,17060439,0.486376,31843.09,T1,250,250,1000,301.0,0.0,0.0
